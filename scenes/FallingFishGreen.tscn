@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/kenney_platformerpack/PNG/Enemies/fishGreen.png" id="1_u7f7q"]
+[ext_resource type="Script" path="res://scenes/FallingFish.gd" id="2_q7v7v"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mf8yh"]
+
+[node name="FallingFishGreen" type="RigidBody2D"]
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("2_q7v7v")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 2
+position = Vector2(47, 32)
+rotation = -3.1415925
+scale = Vector2(0.234375, 0.234375)
+texture = ExtResource("1_u7f7q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(47, 32)
+shape = SubResource("CapsuleShape2D_mf8yh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

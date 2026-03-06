@@ -1,10 +1,49 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene format=3 uid="uid://1vd25l6v26l1"]
 
-[ext_resource path="res://assets/dead.jpg" type="Texture2D" id=1]
+[ext_resource type="Script" uid="uid://tpkky6efhky0" path="res://scenes/LoseScreen.gd" id="1_2x7p6"]
 
-[node name="LoseScreen" type="Node2D"]
+[node name="LoseScreen" type="Control" unique_id=998015414]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2x7p6")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2( 512, 320 )
-scale = Vector2( 0.76, 0.76 )
-texture = ExtResource( 1 )
+[node name="Background" type="ColorRect" parent="." unique_id=1375935475]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12, 0, 0, 1)
+
+[node name="Title" type="Label" parent="." unique_id=1155286039]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 188.0
+offset_right = 657.0
+offset_bottom = 255.0
+theme_override_font_sizes/font_size = 48
+text = "You Lose"
+
+[node name="RetryButton" type="Button" parent="." unique_id=184019923]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 310.0
+offset_right = 632.0
+offset_bottom = 360.0
+text = "Retry"
+
+[node name="QuitButton" type="Button" parent="." unique_id=328813023]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 380.0
+offset_right = 632.0
+offset_bottom = 430.0
+text = "Quit"
+
+[connection signal="pressed" from="RetryButton" to="." method="_on_retry_button_pressed"]
+[connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

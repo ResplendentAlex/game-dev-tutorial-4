@@ -1,7 +1,49 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene format=3 uid="uid://vqfc7cxg4mby"]
 
-[ext_resource path="res://Assets/Keanu.png" type="Texture2D" id=1]
+[ext_resource type="Script" uid="uid://dxi7k674o56ds" path="res://scenes/WinScreen.gd" id="1_a2kmf"]
 
-[node name="WinScreen" type="Sprite2D"]
-position = Vector2( 512.329, 294.151 )
-texture = ExtResource( 1 )
+[node name="WinScreen" type="Control" unique_id=339414571]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a2kmf")
+
+[node name="Background" type="ColorRect" parent="." unique_id=361088503]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.15, 0.1, 1)
+
+[node name="Title" type="Label" parent="." unique_id=2091677980]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 194.0
+offset_right = 673.0
+offset_bottom = 261.0
+theme_override_font_sizes/font_size = 48
+text = "You Win!"
+
+[node name="PlayAgainButton" type="Button" parent="." unique_id=1118506183]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 313.0
+offset_right = 667.0
+offset_bottom = 363.0
+text = "Play Again"
+
+[node name="QuitButton" type="Button" parent="." unique_id=1172733238]
+layout_mode = 0
+offset_left = 487.0
+offset_top = 383.0
+offset_right = 647.0
+offset_bottom = 433.0
+text = "Quit"
+
+[connection signal="pressed" from="PlayAgainButton" to="." method="_on_play_again_button_pressed"]
+[connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

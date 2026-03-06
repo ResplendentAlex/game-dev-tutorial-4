@@ -1,0 +1,83 @@
+[gd_scene format=4 uid="uid://jwuo0sgmjw88"]
+
+[ext_resource type="PackedScene" uid="uid://bc2fujtl13g10" path="res://scenes/Player.tscn" id="1_n57e8"]
+[ext_resource type="PackedScene" uid="uid://c1krf1mn2r57n" path="res://scenes/AreaTrigger.tscn" id="2_hc1m4"]
+[ext_resource type="Texture2D" uid="uid://chgqimvh7rdh6" path="res://assets/Familiar Looking Rocket.png" id="3_m8h4w"]
+[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scenes/Spawner.gd" id="4_2in0d"]
+[ext_resource type="PackedScene" path="res://scenes/FallingFishGreen.tscn" id="5_a80uk"]
+[ext_resource type="PackedScene" path="res://scenes/FallingSaw.tscn" id="6_u1vff"]
+[ext_resource type="Texture2D" uid="uid://cluh2ekc38ktx" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_gr_dirt.png" id="7_qwp14"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xpq2v"]
+texture = ExtResource("7_qwp14")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, -49.81904, -64, 51.80935, -64, 64, -64, 64, -49.97234, 64, 64, -51.22164, 64, -64, 64, -64, 50.585846, -64, -50.134598)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 49.790573, -64, 59.718903, -58.94095, 64, -47.77157, 64, 51.80963, 59.48725, 59.66958, 51.213646, 64, -64, 64)
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, -49.81904, -64, 51.80935, -64, 64, -64, 64, -49.97234, 64, 64, -51.22164, 64, -64, 64, -64, 50.585846, -64, -50.134598)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, -49.81904, -64, 51.80935, -64, 64, -64, 64, -49.97234, 64, 64, -51.22164, 64, -64, 64, -64, 50.585846, -64, -50.134598)
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 0.7445984, 1.7542801, 64, 64, -64, 64)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(1.6712418, -1.0422058, 64, -64, 64, 64, -64, 64)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-59.889618, -59.477177, -49.81904, -64, 64, -64, 64, 64, -51.22164, 64, -60.20023, 60.171097, -64, 50.585846, -64, -50.134598)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 51.80935, -64, 60.463352, -59.175903, 64, -49.97234, 64, 49.7247, 60.185265, 60.306404, 49.327263, 64, -64, 64)
+
+[sub_resource type="TileSet" id="TileSet_0jmjk"]
+tile_size = Vector2i(128, 128)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_xpq2v")
+
+[node name="Level2" type="Node2D" unique_id=1225034040]
+
+[node name="Player" parent="." unique_id=262268384 instance=ExtResource("1_n57e8")]
+position = Vector2(80, 260)
+collision_layer = 3
+collision_mask = 3
+
+[node name="WinMarker" type="Sprite2D" parent="." unique_id=857934858]
+position = Vector2(2200, 150)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_m8h4w")
+
+[node name="Area2D" parent="WinMarker" unique_id=436861611 instance=ExtResource("2_hc1m4")]
+position = Vector2(-142.50012, -291.25)
+scale = Vector2(0.8, 1.25)
+sceneName = "WinScreen"
+
+[node name="LoseArea" parent="." unique_id=1052274196 instance=ExtResource("2_hc1m4")]
+position = Vector2(-253.99997, 592)
+scale = Vector2(20, 0.6)
+sceneName = "Level2"
+
+[node name="SpawnerFish" type="Node2D" parent="." unique_id=2045219485]
+position = Vector2(700, -500)
+script = ExtResource("4_2in0d")
+obstacle = ExtResource("5_a80uk")
+
+[node name="SpawnerSaw" type="Node2D" parent="." unique_id=1852510781]
+position = Vector2(1400, -520)
+script = ExtResource("4_2in0d")
+obstacle = ExtResource("6_u1vff")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=144078386]
+position = Vector2(-17, 287)
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray("AAABAAIAAAAHAAEAAAACAAIAAAAHAAEAAAADAAIAAAAHAAEAAAABAAMAAAABAAAAAAACAAMAAAABAAAAAAADAAMAAAABAAAAAAAAAAMAAAAIAAAAAAAEAAMAAAAHAAAAAAAAAAIAAAAFAAEAAAAEAAIAAAAEAAEAAAAFAAMAAAAHAAEAAAD//wMAAAAHAAEAAAAGAAMAAAAHAAEAAAAHAAMAAAAHAAEAAAAIAAMAAAAHAAEAAAAJAAMAAAAHAAEAAAD+/wMAAAAHAAEAAAD9/wMAAAAHAAEAAAD8/wMAAAAHAAEAAAAKAAMAAAAIAAEAAAD7/wMAAAAGAAEAAAAOAAMAAAAIAAAAAAAPAAMAAAABAAAAAAAQAAMAAAABAAAAAAARAAMAAAABAAAAAAASAAMAAAABAAAAAAATAAMAAAABAAAAAAAUAAMAAAABAAAAAAAPAAIAAAAIAAAAAAAQAAIAAAABAAAAAAARAAIAAAABAAAAAAASAAIAAAABAAAAAAATAAIAAAABAAAAAAATAAEAAAABAAAAAAASAAEAAAABAAAAAAARAAEAAAABAAAAAAAQAAEAAAAIAAAAAAARAAAAAAAIAAAAAAASAAAAAAABAAAAAAATAAAAAAABAAAAAAANAAMAAAAFAAEAAAAOAAIAAAAFAAEAAAAPAAEAAAAFAAEAAAAQAAAAAAAFAAEAAAARAP//AAAFAAEAAAASAP//AAAHAAEAAAATAP//AAAHAAEAAAAUAP//AAAHAAEAAAAZAPz/AAAHAAEAAAAaAPz/AAAHAAEAAAAbAPz/AAAHAAEAAAAcAPz/AAAHAAEAAAAZAP3/AAABAAAAAAAZAP7/AAABAAAAAAAZAP//AAABAAAAAAAZAAAAAAABAAAAAAAZAAEAAAABAAAAAAAaAP3/AAABAAAAAAAaAP7/AAABAAAAAAAaAP//AAABAAAAAAAaAAAAAAABAAAAAAAaAAEAAAABAAAAAAAaAAIAAAABAAAAAAAbAAIAAAABAAAAAAAbAAEAAAABAAAAAAAbAAAAAAABAAAAAAAbAP//AAABAAAAAAAbAP7/AAABAAAAAAAbAP3/AAABAAAAAAAcAP3/AAABAAAAAAAcAP7/AAABAAAAAAAcAP//AAABAAAAAAAcAAAAAAABAAAAAAAcAAEAAAABAAAAAAAcAAIAAAABAAAAAAAZAAIAAAABAAAAAAAZAAMAAAABAAAAAAAaAAMAAAABAAAAAAAbAAMAAAABAAAAAAAcAAMAAAABAAAAAAAUAAIAAAABAAAAAAAUAAEAAAABAAAAAAAUAAAAAAABAAAAAAAVAP7/AAAFAAEAAAAWAP3/AAAFAAEAAAAVAP//AAAIAAAAAAAWAP7/AAAIAAAAAAAXAP3/AAAEAAAAAAAVAAAAAAABAAAAAAAWAP//AAABAAAAAAA=")
+tile_set = SubResource("TileSet_0jmjk")

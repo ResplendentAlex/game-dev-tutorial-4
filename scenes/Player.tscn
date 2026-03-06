@@ -1,6 +1,6 @@
-[gd_scene load_steps=8 format=3 uid="uid://bc2fujtl13g10"]
+[gd_scene format=3 uid="uid://bc2fujtl13g10"]
 
-[ext_resource type="Script" path="res://scenes/player.gd" id="1_xsgpf"]
+[ext_resource type="Script" uid="uid://c6lwpib5hey2c" path="res://scenes/player.gd" id="1_xsgpf"]
 [ext_resource type="Texture2D" uid="uid://dhsqj8dybb7fq" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_alien.png" id="2"]
 
 [sub_resource type="RectangleShape2D" id="1"]
@@ -56,25 +56,25 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_sbh6e"]
 _data = {
-"Idle": SubResource("2"),
-"Jump": SubResource("3"),
-"Walk": SubResource("4")
+&"Idle": SubResource("2"),
+&"Jump": SubResource("3"),
+&"Walk": SubResource("4")
 }
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" unique_id=414250395]
 script = ExtResource("1_xsgpf")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1601719160]
 shape = SubResource("1")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1984690720]
 position = Vector2(0, -25)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2")
 hframes = 4
 frame = 2
 
-[node name="Animator" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_sbh6e")
-}
+[node name="Animator" type="AnimationPlayer" parent="." unique_id=2133205008]
+libraries/ = SubResource("AnimationLibrary_sbh6e")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=198705252]
