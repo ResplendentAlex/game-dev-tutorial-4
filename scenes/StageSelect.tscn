@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://7qn8xcll1rxf"]
+
+[ext_resource type="Script" uid="uid://bl1hhgi45soq0" path="res://scenes/StageSelect.gd" id="1_w5612"]
+
+[node name="StageSelect" type="MarginContainer" unique_id=1055014836]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -106.0
+offset_right = 100.0
+offset_bottom = 106.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w5612")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=939637541]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Level1" type="Button" parent="HBoxContainer" unique_id=2071783524]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+text = "Level 1"
+
+[node name="Level2" type="Button" parent="HBoxContainer" unique_id=1929747398]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Level 2"
+
+[connection signal="pressed" from="HBoxContainer/Level1" to="." method="_on_level_1_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Level2" to="." method="_on_level_2_button_pressed"]

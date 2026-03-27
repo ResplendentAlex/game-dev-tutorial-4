@@ -1,6 +1,7 @@
 # Godot (https://github.com/github/gitignore/blob/main/Godot.gitignore)
 # Godot 4+ specific ignores
 .godot/
+.DS_Store
 
 # Godot-specific ignores
 .import/

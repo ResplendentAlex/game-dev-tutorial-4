@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://751ou282p0pr"]
+
+[ext_resource type="Script" uid="uid://b2i1sjti5gcn4" path="res://scenes/Lives.gd" id="1_wysaa"]
+
+[node name="LifeCounter" type="MarginContainer" unique_id=1863395583]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=623291268]
+layout_mode = 2
+script = ExtResource("1_wysaa")

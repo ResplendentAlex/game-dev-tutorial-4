@@ -1,9 +1,10 @@
 extends RigidBody2D
 
-@export var sceneName = "LoseScreen"
-
 func _on_body_entered(body: Node2D) -> void:
 	if body.get_name() == "Player":
-		get_tree().change_scene_to_file(str("res://scenes/" + sceneName + ".tscn"))
+		Global.lives -= 1
+		if (Global.lives == 0):
+			Global.call_deferred("transition_to_scene", "res://scenes/LoseScreen.tscn")
+		queue_free()
 	else:
 		queue_free()
