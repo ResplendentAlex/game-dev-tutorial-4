@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b118pvmscylk6"]
 
 [ext_resource type="Texture2D" uid="uid://bivk5n8i3vnqc" path="res://assets/kenney_platformerpack/PNG/Enemies/fishBlue.png" id="1_clc22"]
-[ext_resource type="Script" uid="uid://ci1eewj1hyn32" path="res://scenes/FallingFish.gd" id="1_o72ex"]
+[ext_resource type="Script" uid="uid://ci1eewj1hyn32" path="res://scripts/FallingFish.gd" id="1_o72ex"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_o72ex"]
 

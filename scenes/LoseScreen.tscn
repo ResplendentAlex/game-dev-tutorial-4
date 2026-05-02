@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://1vd25l6v26l1"]
 
-[ext_resource type="Script" uid="uid://tpkky6efhky0" path="res://scenes/LoseScreen.gd" id="1_2x7p6"]
+[ext_resource type="Script" uid="uid://tpkky6efhky0" path="res://scripts/LoseScreen.gd" id="1_2x7p6"]
 
 [node name="LoseScreen" type="Control" unique_id=998015414]
 layout_mode = 3

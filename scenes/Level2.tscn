@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bc2fujtl13g10" path="res://scenes/Player.tscn" id="1_n57e8"]
 [ext_resource type="PackedScene" uid="uid://c1krf1mn2r57n" path="res://scenes/AreaTrigger.tscn" id="2_hc1m4"]
 [ext_resource type="Texture2D" uid="uid://chgqimvh7rdh6" path="res://assets/Familiar Looking Rocket.png" id="3_m8h4w"]
-[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scenes/Spawner.gd" id="4_2in0d"]
+[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scripts/Spawner.gd" id="4_2in0d"]
 [ext_resource type="PackedScene" path="res://scenes/FallingFishGreen.tscn" id="5_a80uk"]
 [ext_resource type="PackedScene" path="res://scenes/FallingSaw.tscn" id="6_u1vff"]
 [ext_resource type="Texture2D" uid="uid://cluh2ekc38ktx" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_gr_dirt.png" id="7_qwp14"]

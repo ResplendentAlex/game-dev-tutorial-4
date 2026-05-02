@@ -4,8 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://cluh2ekc38ktx" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_gr_dirt.png" id="2_bwv4p"]
 [ext_resource type="Texture2D" uid="uid://chgqimvh7rdh6" path="res://assets/Familiar Looking Rocket.png" id="3_odhdn"]
 [ext_resource type="PackedScene" uid="uid://c1krf1mn2r57n" path="res://scenes/AreaTrigger.tscn" id="4_dw26h"]
-[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scenes/Spawner.gd" id="5_lrl65"]
+[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scripts/Spawner.gd" id="5_lrl65"]
 [ext_resource type="PackedScene" uid="uid://b118pvmscylk6" path="res://scenes/FallingFish.tscn" id="6_76388"]
+[ext_resource type="Script" uid="uid://daru3v8ogfw76" path="res://scripts/ShootingSpawner.gd" id="7_ecr63"]
 [ext_resource type="PackedScene" uid="uid://751ou282p0pr" path="res://scenes/LifeCounter.tscn" id="7_svatc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_odhdn"]
@@ -74,6 +75,10 @@ scale = Vector2(10, 0.5)
 position = Vector2(820, -645)
 script = ExtResource("5_lrl65")
 obstacle = ExtResource("6_76388")
+
+[node name="Spawner2" type="Node2D" parent="." unique_id=41035192]
+position = Vector2(1487, -223)
+script = ExtResource("7_ecr63")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=425235575]
 

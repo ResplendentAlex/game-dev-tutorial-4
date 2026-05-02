@@ -2,7 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://bpaegc6lsovqt" path="res://assets/Fonts/CC Wild Words Roman.ttf" id="1_0ykhv"]
 [ext_resource type="Texture2D" uid="uid://dhsqj8dybb7fq" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_alien.png" id="2_2wh52"]
-[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scenes/LinkButton.gd" id="2_ow34m"]
+[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scripts/LinkButton.gd" id="2_ow34m"]
 
 [node name="MainMenu" type="MarginContainer" unique_id=988954648]
 anchors_preset = 15

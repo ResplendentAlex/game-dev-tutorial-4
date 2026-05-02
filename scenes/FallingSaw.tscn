@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://assets/kenney_platformerpack/PNG/Enemies/saw.png" id="1_2x2kh"]
-[ext_resource type="Script" path="res://scenes/FallingFish.gd" id="2_o3n85"]
+[ext_resource type="Texture2D" uid="uid://dvv3mspleuvvy" path="res://assets/kenney_platformerpack/PNG/Enemies/saw.png" id="1_2x2kh"]
+[ext_resource type="Script" uid="uid://ci1eewj1hyn32" path="res://scripts/FallingFish.gd" id="2_o3n85"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7xlin"]
 radius = 28.0

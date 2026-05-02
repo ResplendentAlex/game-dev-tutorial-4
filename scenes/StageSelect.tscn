@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://7qn8xcll1rxf"]
 
-[ext_resource type="Script" uid="uid://bl1hhgi45soq0" path="res://scenes/StageSelect.gd" id="1_w5612"]
+[ext_resource type="Script" uid="uid://bl1hhgi45soq0" path="res://scripts/StageSelect.gd" id="1_w5612"]
 
 [node name="StageSelect" type="MarginContainer" unique_id=1055014836]
 anchors_preset = 8

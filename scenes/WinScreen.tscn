@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://vqfc7cxg4mby"]
 
-[ext_resource type="Script" uid="uid://dxi7k674o56ds" path="res://scenes/WinScreen.gd" id="1_a2kmf"]
+[ext_resource type="Script" uid="uid://dxi7k674o56ds" path="res://scripts/WinScreen.gd" id="1_a2kmf"]
 
 [node name="WinScreen" type="Control" unique_id=339414571]
 layout_mode = 3

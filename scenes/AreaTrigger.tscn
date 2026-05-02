@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c1krf1mn2r57n"]
 
-[ext_resource type="Script" uid="uid://38a60xc1gvj0" path="res://scenes/AreaTrigger.gd" id="1_vl5s7"]
+[ext_resource type="Script" uid="uid://38a60xc1gvj0" path="res://scripts/AreaTrigger.gd" id="1_vl5s7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1rrtl"]
 size = Vector2(371, 432)

@@ -1,3 +1,11 @@
+# Tutorial 8
+## Apakah updated movement system beserta partikel lari meningkatkan kualitas game?
+Ya, walaupun perubahannya minim, tetapi partikel yang ditambahkan kepada player membuatnya terlihat lebih hidup dan memberikan player feeling yang lebih memuaskan. Ini juga membantu player untuk menyadari bahwa karakter yang dikendalikannya sedang bergerak atau berlari dengan lebih intuitif.
+
+## Penjelasan pemilihan spawn rate
+Pemilihan spawn rate sebesar 1.5 detik untuk Shooting Mouse dilakukan untuk menjaga keseimbangan permainan (game balance). Durasi ini memberikan tantangan yang cukup bagi pemain tanpa membuatnya terasa tidak adil, sehingga pemain masih memiliki waktu reaksi yang cukup untuk melompat atau menghindar sebelum mouse berikutnya muncul.
+
+
 # Tutorial 6 Changes Summary
 
 ## What Was Added
